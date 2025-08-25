@@ -29,8 +29,8 @@ else:
 ```
 
 ## 🔗 関連リンク
-- [[Day2のGitHubリポジトリを見る](https://github.com/typoassetts20-blip/day2-if-indent)](https://github.com/typoassetts20-blip/day2-if-indent)
-- [[Python公式: if文とインデントの説明](https://docs.python.org/ja/3.13/faq/design.html#why-does-python-use-indentation-for-grouping-of-statements)
+- [[Day2のGitHubリポジトリを見る](https://github.com/typoassetts20-blip/day2-if-indent)](https://github.com/typoassetts20-blip/day2-if-indent)]
+- [[Python公式: if文とインデントの説明](https://docs.python.org/ja/3.13/faq/design.html#why-does-python-use-indentation-for-grouping-of-statements)]
 
 ---
 
