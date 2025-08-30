@@ -1,7 +1,7 @@
 # Python文化摩擦ログ（Day1〜）
 
 ## 進捗
-Day1 ■ / Day2 ■ / Day3 □ / Day4 □ / Day5 □ / Day6 □ / Day7 □
+Day1 ■ / Day2 ■ / Day3 ■ / Day4 □ / Day5 □ / Day6 □ / Day7 □
 
 ## 📅 学習ロードマップ
 | Day | 学習テーマ | 文化摩擦ポイント | 再利用の芽 |
