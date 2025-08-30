@@ -1,6 +1,4 @@
-# Python文化摩擦ログ（Day1〜）
-
-## 進捗
+# 進捗
 Day1 ■ / Day2 ■ / Day3 ■ / Day4 □ / Day5 □ / Day6 □ / Day7 □
 
 ## 📅 学習ロードマップ
