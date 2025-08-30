@@ -6,7 +6,7 @@ Day1 ■ / Day2 ■ / Day3 □ / Day4 □ / Day5 □ / Day6 □ / Day7 □
 ## 📅 学習ロードマップ
 | Day | 学習テーマ | 文化摩擦ポイント | 再利用の芽 |
 |-----|------------|------------------|------------|
-| [Day1](Day1: hello‐python) | print()と文字列 | C#のConsole.WriteLineとの違い。セミコロン不要。 | 出力フォーマットの基礎。 |
+| [Day1](Day1-hello‐python) | print()と文字列 | C#のConsole.WriteLineとの違い。セミコロン不要。 | 出力フォーマットの基礎。 |
 | [Day2](Day2-if-indent) | if文とインデント文化 | {}がない。インデントが構文の一部。 | 条件分岐テンプレ。 |
 | [Day3](Day3-for-range) | forループ＋range() | 終了値は含まれない。 | 繰り返し処理の骨格。 |
 | [Day4](Day4-list-append) | リストとappend() | サイズ可変・型混在OK。 | 入力値蓄積の基盤。 |
